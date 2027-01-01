@@ -20,7 +20,7 @@ from dynamicprompts.samplers import CombinatorialSampler, CyclicalSampler, Rando
 from dynamicprompts.sampling_context import SamplingContext
 from dynamicprompts.wildcards import WildcardManager
 from dynamicprompts.wildcards.values import WildcardValues
-from pytest_lazyfixture import lazy_fixture
+from pytest_lazy_fixtures import lf as lazy_fixture
 
 from tests.conftest import (
     sampling_context_lazy_fixtures,
