@@ -4,7 +4,7 @@ from dynamicprompts.commands import (
 )
 from dynamicprompts.samplers.utils import wildcard_to_variant
 from dynamicprompts.sampling_context import SamplingContext
-from pytest_lazyfixture import lazy_fixture
+from pytest_lazy_fixtures import lf as lazy_fixture
 
 
 @pytest.mark.parametrize(
